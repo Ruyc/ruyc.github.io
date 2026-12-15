@@ -8,6 +8,28 @@ nav: true
 nav_order: 5
 ---
 
+## Teaching
+
+### Guest Lecturer
+
+**University of North Carolina at Chapel Hill**
+
+- [**COMP 790-191: Game Theory in Learning**](https://www.zhundeng.org/course-2026-spring-game-theory-in-learning) (graduate course), Jan. 2026<br>
+  _Learning a Stackelberg Leader's Incentives from Optimal Commitments_
+
+### Teaching Assistant
+
+**Peking University**
+
+- **Conscious Turing Machine**, Spring 2020, 2021 & 2023
+- **Mathematics in Artificial Intelligence**, Yuanpei College (selective, interdisciplinary), Spring 2022
+- **Discrete Mathematics I**, Turing Class (selective undergraduate CS program), Fall 2019 & 2020
+- **Discrete Mathematics II**, Turing Class, Spring 2020
+
+**Beihang University**
+
+- **Real Analysis**, Hua Luogeng Class, Shen Yuan Honors College, Spring 2019
+
 ## Professional Service
 
 ### Guest Editor
@@ -39,28 +61,6 @@ Journal of Machine Learning Research (JMLR); Transactions on Machine Learning Re
 **Conferences:** ACM EC 2023; IJTCS-FAW 2022 & 2023; WINE 2021; IJTCS 2021
 
 **Forum:** The 2nd Cybereconomy and Game Theory Forum in China
-
-## Teaching
-
-### Guest Lecturer
-
-**University of North Carolina at Chapel Hill**
-
-- [**COMP 790-191: Game Theory in Learning**](https://www.zhundeng.org/course-2026-spring-game-theory-in-learning) (graduate course), Jan. 2026<br>
-  _Learning a Stackelberg Leader's Incentives from Optimal Commitments_
-
-### Teaching Assistant
-
-**Peking University**
-
-- **Conscious Turing Machine**, Spring 2020, 2021 & 2023
-- **Mathematics in Artificial Intelligence**, Yuanpei College (selective, interdisciplinary), Spring 2022
-- **Discrete Mathematics I**, Turing Class (selective undergraduate CS program), Fall 2019 & 2020
-- **Discrete Mathematics II**, Turing Class, Spring 2020
-
-**Beihang University**
-
-- **Real Analysis**, Hua Luogeng Class, Shen Yuan Honors College, Spring 2019
 
 ## Talks
 
