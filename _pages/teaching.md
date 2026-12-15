@@ -1,8 +1,8 @@
 ---
 layout: page
 permalink: /misc/
-title: ACADEMIC ACTIVITIES
-nav_title: ACTIVITIES
+title: Academic Activities
+nav_title: Activities
 description:
 nav: true
 nav_order: 5

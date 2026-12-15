@@ -1,0 +1,19 @@
+<p class="selected-legend">(αβ) alphabetical author order · * equal contribution · <a href="{{ '/papers/' | relative_url }}">All publications →</a></p>
+<div class="publications selected-research">
+  <div class="theme-label">Feedback and Incentives in AI Alignment</div>
+  <p class="theme-keywords">LLM alignment · Preference optimization · Training dynamics · Mechanism design · Social welfare</p>
+  <p class="theme-desc">Models and strategic users shape both training data and objectives. What makes alignment reliable and stable, and how can mechanisms elicit truthful preference reports?</p>
+  {% bibliography --group_by none --query @*[selected=true, theme=alignment, homepage_rank=1]* %}
+  {% bibliography --group_by none --query @*[selected=true, theme=alignment, homepage_rank=2]* %}
+  <div class="theme-label">Learning for Prediction and Economic Decisions</div>
+  <p class="theme-keywords">Online learning · Forecast calibration · Regret minimization · Sample complexity · Auction bidding · Contract design</p>
+  <p class="theme-desc">Algorithms use feedback to make predictions and decisions in uncertain or strategic settings. How efficiently can they learn, and what statistical or economic guarantees hold?</p>
+  {% bibliography --group_by none --query @*[selected=true, theme=decisions, homepage_rank=1]* %}
+  {% bibliography --group_by none --query @*[selected=true, theme=decisions, homepage_rank=2]* %}
+  {% bibliography --group_by none --query @*[selected=true, theme=decisions, homepage_rank=3]* %}
+  <div class="theme-label">Strategic Inference and Manipulation</div>
+  <p class="theme-keywords">Stackelberg games · Extensive-form games · Commitment · Preference inference · Payoff manipulation · Query complexity</p>
+  <p class="theme-desc">Strategic players can study a decision maker as closely as it models them. What can they infer about its objectives from its decisions, and how can they shape the information it receives?</p>
+  {% bibliography --group_by none --query @*[selected=true, theme=strategic, homepage_rank=1]* %}
+  {% bibliography --group_by none --query @*[selected=true, theme=strategic, homepage_rank=2]* %}
+</div>

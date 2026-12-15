@@ -22,13 +22,22 @@
   url: 
   color: "#ebb134"
 
-"NeurIPs":
+"NeurIPS":
   url: 
   color: "#ebb134"
 
 "ACM EC":
   url: 
   color: "#ebb134"
+
+"COLT":
+  url: 
+  color: "#ebb134"
+
+# <--preprint-->
+"arXiv":
+  url: 
+  color: "#b31b1b"
 
 # <--journal-->
 "Games Econ. Behav.":

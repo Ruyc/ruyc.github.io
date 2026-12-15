@@ -2,7 +2,7 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Yurong Chen&nbsp;&nbsp;陈昱蓉 # the website title (if blank, full name will be used instead)
+title: Yurong&nbsp;Chen&nbsp; 陈昱蓉 # the website title (if blank, full name will be used instead)
 first_name: Yurong
 middle_name:
 last_name: Chen
@@ -353,6 +353,10 @@ enable_publication_badges:
 # Filter out certain bibtex entry keywords used internally from the bib output
 filtered_bibtex_keywords:
   [
+    theme,
+    takeaway,
+    homepage_rank,
+    note,
     abbr,
     abstract,
     additional_info,
@@ -499,7 +503,7 @@ third_party_libraries:
     version: "5.5.0"
   google_fonts:
     url:
-      fonts: "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"
+      fonts: "https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Material+Icons&display=swap"
   highlightjs:
     integrity:
       css:
