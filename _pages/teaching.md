@@ -66,12 +66,14 @@ Journal of Machine Learning Research (JMLR); Transactions on Machine Learning Re
 
 **Calibeating Made Simple**
 
+- INFORMS Annual Meeting, San Francisco, CA, USA, Nov. 2026
 - 39th Annual Conference on Learning Theory (COLT 2026), San Diego, CA, USA, Jul. 2026
 - Easy Peasy Workshop at ACM EC 2026, Rome, Italy, Jul. 2026
 - JECCO UK 2026, All Souls College, University of Oxford, Oxford, UK, Jul. 2026
 
 **Learning a Stackelberg Leader's Incentives from Optimal Commitments**
 
+- Paris Game Theory Seminar, Institut Henri Poincaré, Paris, France, Nov. 2026
 - **Keynote**, Online Learning and Economics (OLE) Workshop at ACM EC 2026, Rome, Italy, Jul. 2026
 - FairPlay Seminar, Criteo, Paris, France, Apr. 2026
 - Max Planck Institute for Intelligent Systems, Tübingen, Germany, Nov. 2025
@@ -87,6 +89,7 @@ Journal of Machine Learning Research (JMLR); Transactions on Machine Learning Re
 
 **How Sampling Shapes LLM Alignment: From One-Shot Optima to Iterative Dynamics**
 
+- Max Planck Institute for Intelligent Systems, Tübingen, Germany, Nov. 2026
 - 2026 ESIF Economics and AI+ML Meeting, Cornell University, Ithaca, NY, USA, Jun. 2026
 - EconCS Talk, Harvard University, Cambridge, MA, USA, Jun. 2026
 - FORC 2026 Highlights Track, Harvard University, Cambridge, MA, USA, Jun. 2026
