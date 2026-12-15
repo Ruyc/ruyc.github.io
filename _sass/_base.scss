@@ -1461,3 +1461,93 @@ h4,
 }
 
 
+// Activities page: aligned rows for teaching, service and talks (2026-12 revision)
+.activities {
+  h2 {
+    margin-top: 2.5rem;
+  }
+  h3 {
+    margin: 1.5rem 0 0.35rem;
+    padding-left: 0.75rem;
+    border-left: 4px solid var(--global-theme-color);
+    font-size: 1.15rem;
+    line-height: 1.35;
+  }
+  table {
+    width: 100%;
+    margin: 0;
+    table-layout: fixed;
+    border-collapse: collapse;
+  }
+  td {
+    padding: 0.25rem 1rem 0.25rem 0;
+    border: 0;
+    line-height: 1.45;
+    vertical-align: baseline;
+  }
+  td:first-child {
+    width: 14rem;
+  }
+  td:nth-child(3) {
+    width: 10.75rem;
+    padding-right: 0;
+    font-size: 0.95rem;
+    color: var(--global-text-color-light);
+  }
+  tr:has(td:first-child strong) td {
+    padding-top: 0.6rem;
+  }
+  td small {
+    font-size: 0.95rem;
+    color: var(--global-text-color-light);
+  }
+  .talks {
+    td {
+      padding-top: 0.13rem;
+      padding-bottom: 0.13rem;
+    }
+    td:first-child {
+      width: 6rem;
+      color: var(--global-text-color-light);
+    }
+  }
+  .tag {
+    display: inline-block;
+    padding: 0 0.45rem;
+    border-radius: 0.25rem;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: var(--global-theme-color);
+    background-color: color-mix(in srgb, var(--global-theme-color) 10%, transparent);
+  }
+  @media (max-width: 576px) {
+    table,
+    tbody {
+      display: block;
+    }
+    tr {
+      display: grid;
+      grid-template-columns: 6rem 1fr;
+      column-gap: 0.75rem;
+      padding: 0.3rem 0;
+    }
+    tr:has(td:first-child strong) {
+      padding-top: 0.6rem;
+    }
+    tr td,
+    tr:has(td:first-child strong) td,
+    .talks tr td,
+    .talks tr td:first-child {
+      display: block;
+      width: auto;
+      padding: 0;
+    }
+    tr td:nth-child(3) {
+      grid-column: 2;
+    }
+    .talks tr {
+      grid-template-columns: 5.25rem 1fr;
+      padding: 0.25rem 0;
+    }
+  }
+}
